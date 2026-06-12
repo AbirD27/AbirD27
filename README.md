@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://personal-portfolio-six-topaz-50.vercel.app/](https://personal-portfolio-six-topaz-50.vercel.app/)
 
-- 💬 Ask me about **Python, Flask, and APIs**
+- 💬 Ask me about **Java, JDBC, SQL, SpringBoot, Python, Flask, and APIs**
 
 - 📫 How to reach me **dattaabir2125@gmail.com**
 
